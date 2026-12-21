@@ -6,8 +6,8 @@ CTP.ANGELA = {
 "t": "chao",
 "m": "lit",
 "b": "ten",
-"en": "Hello there, everyone! I'm Angela, and I've come from Lit Education. Let me take you exploring!",
-"vi": "Chào các bạn nhỏ! Chị là Angela, đại diện của Lit Education. Để chị dẫn các em đi một vòng khám phá nha.",
+"en": "Hello there, everyone! I'm Angela, and I've come from LIT Education. Let me take you exploring!",
+"vi": "Chào các bạn nhỏ! Chị là Angela, đại diện của LIT Education. Để chị dẫn các em đi một vòng khám phá nha.",
 "g": "lit_mo_01",
 "h": "029200"
 },
@@ -146,8 +146,8 @@ CTP.ANGELA = {
 "t": "goi-y",
 "m": "tieng",
 "b": "bo",
-"en": "Shall I tell you a secret? Bong and Bich's dad made this game, side by side with Lit Education. That's why every page feels like a bedtime story.",
-"vi": "Chị kể cho các em một bí mật nhé? Game này do Bố của Bông và Bịch đồng hành cùng Lit Education làm ra đó. Bởi vậy trang nào cũng giống một câu chuyện kể trước giờ đi ngủ.",
+"en": "Shall I tell you a secret? Bong and Bich's dad made this game, side by side with LIT Education. That's why every page feels like a bedtime story.",
+"vi": "Chị kể cho các em một bí mật nhé? Game này do Bố của Bông và Bịch đồng hành cùng LIT Education làm ra đó. Bởi vậy trang nào cũng giống một câu chuyện kể trước giờ đi ngủ.",
 "g": "lit_mo_15",
 "h": "8b7842"
 },
@@ -176,8 +176,8 @@ CTP.ANGELA = {
 "ma": "K2",
 "t": "gioi-thieu",
 "b": "bo",
-"en": "So that's the end of the first part of The Journey of Dreams. Bong and Bich's dad made this game side by side with Lit Education, so that learning English could be an adventure.",
-"vi": "Vậy là hết phần đầu tiên Hành trình của những giấc mơ. Bố của Bông và Bịch đồng hành cùng Lit Education làm ra game này, để học tiếng Anh cũng là đi phiêu lưu.",
+"en": "So that's the end of the first part of The Journey of Dreams. Bong and Bich's dad made this game side by side with LIT Education, so that learning English could be an adventure.",
+"vi": "Vậy là hết phần đầu tiên Hành trình của những giấc mơ. Bố của Bông và Bịch đồng hành cùng LIT Education làm ra game này, để học tiếng Anh cũng là đi phiêu lưu.",
 "g": "lit_ket_02",
 "h": "adab29"
 },
@@ -185,8 +185,8 @@ CTP.ANGELA = {
 "ma": "K3",
 "t": "may-tinh",
 "b": "bame",
-"en": "Would your mum or dad like to know more about Lit Education? There's a page just for them.",
-"vi": "Ba mẹ các bạn có muốn biết thêm về Lit Education không? Có một trang dành riêng cho ba mẹ đây.",
+"en": "Would your mum or dad like to know more about LIT Education? There's a page just for them.",
+"vi": "Ba mẹ các bạn có muốn biết thêm về LIT Education không? Có một trang dành riêng cho ba mẹ đây.",
 "g": "lit_ket_03",
 "h": "726515"
 },
